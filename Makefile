@@ -8,9 +8,6 @@ pcl/registration.so: setup.py pcl/_pcl.pxd pcl/pcl_defs.pxd \
                       pcl/registration.pyx
 	python setup.py build_ext --inplace
 
-test: pcl/_pcl.so tests/test.py
-	nosetests -s
-
 clean:
 	rm -rf build
 	rm -f pcl/_pcl.cpp pcl/_pcl.so pcl/registration.so

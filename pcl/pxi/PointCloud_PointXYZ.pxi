@@ -17,7 +17,7 @@ cimport pcl_sample_consensus as pcl_sac
 cimport pcl_segmentation as pcl_seg
 cimport pcl_surface as pcl_srf
 cimport pcl_range_image as pcl_rim
-cimport pcl_registration_160 as pcl_reg
+cimport pcl_registration as pcl_reg
 
 from libcpp cimport bool
 cimport indexing as idx
